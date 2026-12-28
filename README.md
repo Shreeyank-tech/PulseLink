@@ -173,6 +173,19 @@ If Windows stays on **Waiting for Android**, confirm that both devices can reach
 
 When [opening an issue](https://github.com/Shreeyank-tech/PulseLink/issues/new), include both app versions, Windows and Android versions, PC model, connection method, steps to reproduce and what happened. For missing sensors, include the relevant lines from **Compatibility report → Save report**. Remove names, IP addresses, device IDs and private game or process details first.
 
+
+## Tested Compatibility
+
+| Platform     | Tested on                       |
+|--------------|---------------------------------|
+| Windows      | Windows 11 (x64)                |
+| Processor    | Intel Core i5                   |
+| Graphics     | Intel UHD Graphics              |
+| Android      | Android 8, 10 and 16            |
+| Connectivity | Wi-Fi, USB tethering, hotspot   |
+
+Testing is ongoing. Hardware and sensor compatibility may vary across devices.
+
 <details>
 <summary>Verify the Public Beta 1 downloads with SHA-256</summary>
 
