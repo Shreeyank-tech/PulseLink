@@ -1,0 +1,32 @@
+PulseLink and PulseCore
+Personal use and testing license
+Version 1.00.00 | Public Beta 1
+
+Copyright 2026 Shreeyank Bankar, to the extent of the author's rights.
+
+Scope
+
+This document reproduces the permissions and warranty notices supplied
+with the Windows and Android builds. Each section applies to the named
+build. The permissions cover original PulseLink and PulseCore software
+to the extent of the author's rights. This is not an open-source license.
+
+Windows installer and application
+
+You may install, use and share unchanged copies of this build for personal use and feedback. This permission covers PulseLink and PulseCore. Third-party components retain their own licenses. Nothing here restricts rights granted by those licenses, including modification for personal use, reverse engineering for debugging those modifications, and replacing or relinking LGPL components. No endorsement by third-party authors is implied.
+
+This software is supplied as is without warranties to the extent permitted by applicable law. Sensor data can be delayed, incomplete or incorrect. Do not rely on readings for safety-critical decisions. No statutory rights are waived.
+
+Android application
+
+You may install, use and share unchanged copies of this testing build for personal testing and feedback. This permission covers PulseLink and PulseCore. Third-party components retain their own licenses. Nothing here restricts rights granted by those licenses, including modification for personal use, reverse engineering for debugging those modifications, and replacing or relinking LGPL components. No endorsement by third-party authors is implied.
+
+This experimental software is supplied as is without warranties to the extent permitted by applicable law. Sensor data can be delayed, incomplete or incorrect. Do not rely on readings for safety-critical decisions. No statutory rights are waived.
+
+Third-party software
+
+The terms above do not limit rights granted by third-party licenses.
+See ACKNOWLEDGEMENTS.md and the notices included with each application
+for component credits, license texts and the location of the PawnIO
+module source. The optional PawnIO driver and the Microsoft runtime
+are separately installed products governed by their respective terms.
