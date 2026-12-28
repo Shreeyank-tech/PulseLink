@@ -2,6 +2,8 @@
 
 **Your PC. Your pulse.** · Powered by PulseCore
 
+🌐 [Official PulseLink Website](https://pulselink-1ez.pages.dev/)
+
 <p align="center">
   <img alt="Version" src="https://img.shields.io/badge/version-v1.00.00_Beta_1-blue">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows_%7C_Android-green">
