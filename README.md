@@ -3,6 +3,12 @@
 **Your PC. Your pulse.** · Powered by PulseCore
 
 <p align="center">
+  <img alt="Version" src="https://img.shields.io/badge/version-v1.00.00_Beta_1-blue">
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows_%7C_Android-green">
+  <img alt="Downloads" src="https://img.shields.io/github/downloads/Shreeyank-tech/PulseLink/total">
+</p>
+
+<p align="center">
   <a href="https://github.com/Shreeyank-tech/PulseLink/releases/download/v1.00.00-beta.1/PulseLink_Setup_v1.00.00.exe"><img alt="Download for Windows (.exe)" src="https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge"></a>
   &nbsp;
   <a href="https://github.com/Shreeyank-tech/PulseLink/releases/download/v1.00.00-beta.1/PulseLink_v1.00.00.apk"><img alt="Download for Android (.apk)" src="https://img.shields.io/badge/Download_for_Android-146C43?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
