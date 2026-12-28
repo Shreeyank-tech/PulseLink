@@ -12,6 +12,118 @@ Keep your game on the main display and watch your PC’s performance on an Andro
 
 [Find a release](https://github.com/Shreeyank-tech/PulseLink/releases) · [Report a bug](https://github.com/Shreeyank-tech/PulseLink/issues/new) · [License](LICENSE.txt) · [Acknowledgements](ACKNOWLEDGEMENTS.md)
 
+## Screenshots
+
+### Gaming Mode
+
+Monitor your PC's performance while gaming with a customizable dashboard.
+
+![Gaming Mode](screenshots/gaming-landscape.png)
+
+### Detailed Monitoring
+
+View real-time hardware statistics, temperatures, fan speeds and more.
+
+![Detailed Monitoring](screenshots/details-fullscreen.png)
+
+<details>
+<summary><b>🎮 Gaming Mode & Custom Layouts</b></summary>
+
+<br>
+
+![Fullscreen Gaming](screenshots/gaming-fullscreen.png)
+
+<p align="center">
+  <img src="screenshots/gaming-overview.png" width="30%">
+  <img src="screenshots/gaming-portrait.png" width="30%">
+  <img src="screenshots/gaming-gpu.png" width="30%">
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 Detailed Monitoring & Game Tracking</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="screenshots/details-portrait.png" width="30%">
+  <img src="screenshots/details-game.png" width="30%">
+  <img src="screenshots/details-minimized.png" width="30%">
+</p>
+
+</details>
+
+<details>
+<summary><b>🔴 Session Recording</b></summary>
+
+<br>
+
+![Session Recording](screenshots/recording-landscape.png)
+
+</details>
+
+<details>
+<summary><b>💻 PC Specifications</b></summary>
+
+<br>
+
+### System Information
+
+<p align="center">
+  <img src="screenshots/specs-device.png" width="30%">
+  <img src="screenshots/specs-motherboard.png" width="30%">
+  <img src="screenshots/specs-bios.png" width="30%">
+</p>
+
+### Hardware
+
+<p align="center">
+  <img src="screenshots/specs-cpu.png" width="30%">
+  <img src="screenshots/specs-graphics.png" width="30%">
+  <img src="screenshots/specs-memory.png" width="30%">
+</p>
+
+### Storage, Display & Cooling
+
+<p align="center">
+  <img src="screenshots/specs-storage.png" width="30%">
+  <img src="screenshots/specs-display.png" width="30%">
+  <img src="screenshots/specs-cooling.png" width="30%">
+</p>
+
+### Operating System
+
+<p align="center">
+  <img src="screenshots/specs-os.png" width="30%">
+</p>
+
+</details>
+
+<details>
+<summary><b>⚙️ Settings, Connectivity & Sensors</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="screenshots/pc-connection.png" width="30%">
+  <img src="screenshots/settings.png" width="30%">
+  <img src="screenshots/sensor-snapshot.png" width="30%">
+</p>
+
+</details>
+
+<details>
+<summary><b>🖥️ Windows Host Application</b></summary>
+
+<br>
+
+![Windows Host](screenshots/windows-host.png)
+
+</details>
+
+---
+
 ## Public Beta 1 · v1.00.00
 
 **This is a testing build.** The public repository contains documentation. The buttons above download Public Beta 1. You can also find both files under **Releases → Assets**. GitHub’s automatic source archives contain the repository files.
